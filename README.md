@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Muhammed Ağırman 👋</h1>
 
-<!--
-**muhammedagirman/muhammedagirman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Computer Engineering Student | Embedded Systems & Hardware Architecture
+</h3>
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a second-year Computer Engineering student at Fırat University, building my career in embedded systems and hardware architecture.
+
+## ⚙️ Technical Interests
+
+- Embedded Systems
+- Computer Architecture
+- Microcontrollers
+- Digital Logic Design
+- Low-Level Programming
+- Hardware–Software Integration
+
+## 🚀 Leadership & Community
+
+- ÜNİDES Project Coordinator
+- YZGİİ Medium Committee Coordinator
+
+## 📂 Featured Projects
+
+- [Harput: Son Şafak](https://github.com/FuatKacar/harput-son-safak)
+- [Fırat Student Assistant](https://github.com/OguzataKoldemir/firat-student-assistant)
