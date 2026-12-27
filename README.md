@@ -17,6 +17,12 @@ I'm a second-year Computer Engineering student at Fırat University, building my
 - Low-Level Programming
 - Hardware–Software Integration
 
+## ✍️ Technical Writing & Research
+
+I actively research embedded systems and hardware architecture, explore technical articles on Medium, and publish my own articles to share the knowledge I gain throughout my learning journey.
+
+📖 [Explore my articles on Medium](https://medium.com/@agirmanmuhammedd)
+
 ## 🚀 Leadership & Community
 
 - ÜNİDES Project Coordinator
