@@ -25,10 +25,14 @@ I actively research embedded systems and hardware architecture, explore technica
 
 ## 🚀 Leadership & Community
 
-- ÜNİDES Project Coordinator
-  - [Official Project Acceptance – Ministry of Youth and Sports](https://genclikhizmetleri.gov.tr/wp-content/uploads/2026/11/5-UNIDES_7_Donem_Yayin_Listesi_17112026_son.pdf#page=10)
-  - Coordinator appointment document available upon request.
-- YZGİİ Medium Committee Coordinator
+### ÜNİDES Project Coordinator
+
+Leading a project supported by the Turkish Ministry of Youth and Sports (GSB), focusing on embedded systems, hardware development, hands-on engineering education, and project-based mentorship for vocational high school students.
+
+- 📄 [Official Project Acceptance (GSB)](https://genclikhizmetleri.gov.tr/wp-content/uploads/2026/11/5-UNIDES_7_Donem_Yayin_Listesi_17112026_son.pdf#page=10)
+- 📄 [Official Coordinator Appointment Document](./ÜNİDES%20Yönetim%20Kurulu%20Kararı%20İmzalı.pdf)
+
+### YZGİİ Medium Committee Coordinator
 
 ## 📂 Featured Projects
 
