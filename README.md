@@ -14,7 +14,6 @@ I'm a second-year Computer Engineering student at Fırat University, building my
 - Computer Architecture
 - Microcontrollers
 - Digital Logic Design
-- Low-Level Programming
 - Hardware–Software Integration
 
 ## ✍️ Technical Writing & Research
